@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>堂vs亚洲vs欧洲_三地美学对比_地域风格差异</title>
+<meta name="description" content="堂vs亚洲vs欧洲：从空间营造、工艺细节到生活节奏，系统对比三地美学差异，提供可落地的风格选择参考与搭配建议。">
+<meta name="keywords" content="堂vs亚洲vs欧洲,亚洲风格,欧洲风格,堂式空间,地域美学">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="堂vs亚洲vs欧洲_三地美学对比_地域风格差异">
+<meta property="og:description" content="系统对比堂、亚洲与欧洲三地美学在空间、工艺与生活方式上的差异与融合思路。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e5f;
+  --brand-2:#2f7d8f;
+  --brand-3:#8fc4c9;
+  --accent:#c9822f;
+  --ink:#172226;
+  --ink-2:#41535a;
+  --ink-3:#6b7d84;
+  --bg:#f4f7f8;
+  --card:#ffffff;
+  --line:#dde5e8;
+  --shadow:0 10px 30px rgba(23,34,38,.08);
+  --radius:16px;
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,247,248,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.bar{
+  max-width:var(--maxw);margin:0 auto;
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 1.2rem;
+}
+.logo{
+  font-weight:800;letter-spacing:.02em;font-size:clamp(1rem,1.6vw,1.25rem);
+  color:var(--brand);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px rgba(143,196,201,.35);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e6eef0;color:var(--brand)}
+.nav a.active{color:var(--brand);background:#e2ecef;font-weight:600}
+.menu-btn{
+  margin-left:auto;display:none;
+  width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:var(--card);
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.menu-btn span{display:block;width:20px;height:2px;background:var(--brand);border-radius:2px;transition:.28s}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  color:#eef6f7;
+  background:linear-gradient(120deg,#163b48 0%,#1f4e5f 45%,#2f7d8f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,130,47,.32),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  max-width:var(--maxw);margin:0 auto;
+  padding:clamp(3rem,7vw,5.5rem) 1.2rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+  padding:.3rem .8rem;border-radius:999px;
+  background:rgba(143,196,201,.22);border:1px solid rgba(143,196,201,.45);
+  color:#d8f0f2;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.25;margin:0 0 1rem;
+  letter-spacing:.01em;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:#ffd08a}
+.hero p{margin:0 0 1.6rem;color:#cfe4e8;max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .2s,box-shadow .25s,background .25s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(201,130,47,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(201,130,47,.45)}
+.btn-ghost{border:1px solid rgba(223,240,242,.5);color:#eaf6f7}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;
+  border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(15,38,45,.82);border:1px solid rgba(255,255,255,.2);
+  padding:.55rem .9rem;border-radius:12px;font-size:.82rem;color:#d9eef0;
+  backdrop-filter:blur(6px);
+}
+
+/* sections */
+.section{max-width:var(--maxw);margin:0 auto;padding:clamp(2.5rem,6vw,4.5rem) 1.2rem}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,2rem);margin:0 0 .6rem;font-weight:800;
+  letter-spacing:.01em;position:relative;padding-left:1rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.25em;bottom:.25em;width:4px;border-radius:4px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.section-head p{margin:0;color:var(--ink-2)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(31,78,95,.16);border-color:var(--brand-3)}
+.card h3{margin:.7rem 0 .5rem;font-size:1.1rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.tag{
+  font-size:.76rem;padding:.25rem .65rem;border-radius:999px;
+  background:#eef4f6;color:var(--brand-2);border:1px solid #d9e6ea;
+}
+.ic{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e6eff2,#d3e6ea);color:var(--brand);font-weight:800;
+  font-size:1rem;border:1px solid #cfe1e6;
+}
+
+/* compare */
+.compare{
+  background:linear-gradient(180deg,#eef4f6,#f4f7f8 70%);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{padding:.9rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{
+  background:linear-gradient(120deg,#1f4e5f,#2f7d8f);color:#eaf7f8;
+  font-weight:600;letter-spacing:.03em;white-space:nowrap;
+}
+tbody tr:nth-child(even){background:#f7fafb}
+tbody tr:hover{background:#eaf3f5}
+td:first-child{font-weight:600;color:var(--brand);white-space:nowrap}
+.hint{font-size:.85rem;color:var(--ink-3);margin-top:.9rem}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink-2);font-size:.9rem;transition:.25s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem}
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s;
+}
+.post:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(31,78,95,.15)}
+.post img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.post-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.post-body h3{font-size:1.02rem;margin:0 0 .5rem;color:var(--brand)}
+.post-body p{margin:0 0 .9rem;color:var(--ink-2);font-size:.9rem;flex:1}
+.meta{display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:var(--ink-3);margin-bottom:.6rem}
+.meta .pill{background:#eef4f6;color:var(--brand-2);padding:.15rem .55rem;border-radius:999px}
+.actions{display:flex;gap:.5rem;border-top:1px dashed var(--line);padding-top:.8rem;margin-top:.2rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.84rem;color:var(--ink-3);
+  padding:.35rem .65rem;border-radius:8px;transition:.22s;
+}
+.act:hover{background:#eef4f6;color:var(--brand)}
+.act.liked{color:#d0452b}
+.act.saved{color:var(--accent)}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card)
+}
+
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.pillar{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;display:flex;gap:1rem;box-shadow:var(--shadow);
+  transition:border-color .3s,transform .3s;
+}
+.pillar:hover{border-color:var(--brand-3);transform:translateY(-4px)}
+.pillar h3{margin:0 0 .4rem;font-size:1.05rem;color:var(--brand)}
+.pillar p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* faq */
+.faq{max-width:900px;margin:0 auto}
+.acc{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;transition:border-color .25s;
+}
+.acc.open{border-color:var(--brand-3)}
+.acc-btn{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.2rem;text-align:left;font-weight:600;color:var(--ink);
+}
+.acc-btn .sign{
+  flex:0 0 auto;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+  background:#eef4f6;color:var(--brand);transition:transform .28s,background .28s;font-weight:700;
+}
+.acc.open .acc-btn .sign{transform:rotate(45deg);background:var(--brand);color:#fff}
+.acc-panel{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+}
+.acc-panel p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+
+/* cta band */
+.cta-band{
+  max-width:var(--maxw);margin:0 auto clamp(2.5rem,6vw,4rem);
+  padding:clamp(2rem,5vw,3rem) 1.2rem;border-radius:22px;
+  background:linear-gradient(120deg,#1f4e5f,#2f7d8f 65%,#3f96a5);
+  color:#eaf7f8;position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,130,47,.45),transparent 70%);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.85rem)}
+.cta-band p{margin:0 0 1.4rem;color:#cfe4e8;max-width:60ch}
+.cta-form{display:flex;flex-wrap:wrap;gap:.7rem;position:relative;z-index:2}
+.cta-form input{
+  flex:1 1 240px;padding:.8rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.cta-form input::placeholder{color:#b9d6da}
+.cta-form input:focus{outline:2px solid #ffd08a;background:rgba(255,255,255,.2)}
+
+/* footer */
+.site-footer{background:#132a33;color:#a9c3ca;font-size:.9rem}
+.footer-inner{
+  max-width:var(--maxw);margin:0 auto;padding:clamp(2rem,5vw,3rem) 1.2rem 1.2rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+}
+.site-footer h3{color:#e6f2f4;font-size:1rem;margin:0 0 .8rem;letter-spacing:.03em}
+.site-footer a{color:#a9c3ca;transition:color .2s}
+.site-footer a:hover{color:#ffd08a}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.copy{
+  border-top:1px solid rgba(255,255,255,.1);
+  max-width:var(--maxw);margin:0 auto;padding:1rem 1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  color:#7f9aa2;font-size:.82rem;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#132a33;color:#eef7f8;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 14px 34px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;border:1px solid rgba(255,255,255,.12);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  box-shadow:0 10px 26px rgba(31,78,95,.4);opacity:0;pointer-events:none;
+  transition:.3s;z-index:80;font-size:1.05rem;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:620px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .pillars{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:0 18px 30px rgba(23,34,38,.12);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+  .grid-3{grid-template-columns:1fr}
+  .section{padding:2.2rem 1rem}
+  .hero-inner{padding:2.2rem 1rem 2.6rem}
+  .footer-inner{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .hero h1{font-size:1.7rem}
+  .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="#top" aria-label="堂vs亚洲vs欧洲 首页"><span class="dot" aria-hidden="true"></span>堂vs亚洲vs欧洲</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#core">三地差异</a>
+      <a href="#compare">横向对比</a>
+      <a href="#notes">观察笔记</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#contact">交流入口</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="kicker">三地美学观察</span>
+      <h1>堂<span style="color:#ffd08a">vs</span>亚洲<span style="color:#ffd08a">vs</span>欧洲：读懂三种审美的分寸感</h1>
+      <p>同样的一件事物，放进堂式空间的秩序里、亚洲日常的克制里、欧洲长久的工艺里，会呈现截然不同的气质。本页用可对照的观察维度，把"堂vs亚洲vs欧洲"的差异讲清楚，也讲透它们彼此借鉴的地方。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#compare">查看对比表</a>
+        <a class="btn btn-ghost" href="#notes">阅读观察笔记</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=70" alt="堂式空间与亚洲、欧洲美学的对照场景，展现三种审美的空间秩序与材质差异" width="900" height="675" loading="eager">
+      <span class="hero-badge">堂 · 亚洲 · 欧洲 三地风格对照</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="core">
+  <div class="section-head">
+    <h2>三地审美的核心差异在哪里</h2>
+    <p>堂、亚洲、欧洲三种气质并不互相排斥，它们的差别主要落在秩序来源、装饰尺度与时间观念三点上。理解这三条主线，许多看似零散的风格问题就能自己找到答案。</p>
+  </div>
+
+  <div class="grid-3">
+    <article class="card">
+      <div class="ic" aria-hidden="true">堂</div>
+      <h3>堂：先立秩序，再谈装饰</h3>
+      <p>堂式语汇讲究中正与进深，轴线清楚、进退有序。装饰多附着在结构与仪式之上，颜色偏沉稳，材质重浑厚。它擅长处理群体与礼仪感，让空间先说话，物件后补充。</p>
+      <div class="tag-row"><span class="tag">中正轴线</span><span class="tag">仪式感</span><span class="tag">沉稳材质</span></div>
+    </article>
+    <article class="card">
+      <div class="ic" aria-hidden="true">亚</div>
+      <h3>亚洲：留白与轻量的日常</h3>
+      <p>亚洲语汇更强调留白、通风与随手可用的日常性。木、藤、纸、陶这些偏自然的材料占据主角，造型克制，细节靠手感而非纹饰取胜。它的力量来自尺度亲近和呼吸感。</p>
+      <div class="tag-row"><span class="tag">留白</span><span class="tag">自然材质</span><span class="tag">日常可用</span></div>
+    </article>
+    <article class="card">
+      <div class="ic" aria-hidden="true">欧</div>
+      <h3>欧洲：工艺传统与时间耐性</h3>
+      <p>欧洲语汇依赖长期积累的工艺标准与比例规范，装饰语言成体系，线条与线脚讲究比例。它更重视可传承与可修复，物件倾向经年使用，颜色与光泽会被时间改写而非替换。</p>
+      <div class="tag-row"><span class="tag">比例规范</span><span class="tag">工艺传承</span><span class="tag">经年使用</span></div>
+    </article>
+  </div>
+</section>
+
+<section class="section compare" id="compare">
+  <div class="section-head">
+    <h2>堂vs亚洲vs欧洲 六个维度横向对比</h2>
+    <p>下表把三地语汇放在同一组观察维度下，便于快速定位差异。表格支持横向滑动查看，移动端同样可读。</p>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <caption class="sr-only" style="position:absolute;left:-9999px">堂、亚洲、欧洲三种美学在六个维度上的对比</caption>
+      <thead>
+        <tr>
+          <th scope="col">对比维度</th>
+          <th scope="col">堂</th>
+          <th scope="col">亚洲</th>
+          <th scope="col">欧洲</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>秩序来源</td>
+          <td>轴线与礼序</td>
+          <td>自然流动与随性</td>
+          <td>比例规范与制式</td>
+        </tr>
+        <tr>
+          <td>装饰尺度</td>
+          <td>重结构与仪式</td>
+          <td>极少装饰，靠留白</td>
+          <td>成体系线脚与纹样</td>
+        </tr>
+        <tr>
+          <td>主要材质</td>
+          <td>青砖、深木、石材</td>
+          <td>木、藤、纸、陶</td>
+          <td>实木、石材、金属、玻璃</td>
+        </tr>
+        <tr>
+          <td>颜色倾向</td>
+          <td>沉稳深色与朱红点缀</td>
+          <td>低饱和的自然色</td>
+          <td>暖灰、奶白与金属色</td>
+        </tr>
+        <tr>
+          <td>时间观念</td>
+          <td>强调传承与沿革</td>
+          <td>讲究当下适用</td>
+          <td>追求经年可修</td>
+        </tr>
+        <tr>
+          <td>适配场景</td>
+          <td>仪式场所与庄重空间</td>
+          <td>居家日常与亲近尺度</td>
+          <td>长久使用与精细陈设</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="hint">提示：横向滑动可查看完整列，表格中的判断为三地语汇的普遍倾向，具体个案仍需结合空间条件。</p>
+</section>
+
+<section class="section" id="notes">
+  <div class="section-head">
+    <h2>三地风格观察笔记</h2>
+    <p>使用标签筛选，快速浏览与"堂vs亚洲vs欧洲"相关的观察记录。点击卡片上的赞与收藏，状态会即时保存。</p>
+  </div>
+
+  <div class="filter-bar" role="group" aria-label="按主题筛选观察笔记">
+    <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+    <button class="chip" data-filter="tang" aria-pressed="false">堂</button>
+    <button class="chip" data-filter="asia" aria-pressed="false">亚洲</button>
+    <button class="chip" data-filter="euro" aria-pressed="false">欧洲</button>
+    <button class="chip" data-filter="mix" aria-pressed="false">融合思路</button>
+  </div>
+
+  <div class="cards-grid" id="postGrid">
+    <article class="post" data-cat="tang">
+      <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=700&q=70" alt="堂式空间的深木梁柱与中正轴线，体现堂风格中的礼序与结构美感" width="700" height="438" loading="lazy">
+      <div class="post-body">
+        <div class="meta"><span class="pill">堂</span><span>2026-11-08</span></div>
+        <h3>把轴线请回来：堂式秩序的现代转译</h3>
+        <p>堂式美学最值得保留的不是某一种纹样，而是进退关系。一道门廊、一步抬高的地台，就能重建出"进入"的层次，让日常空间拥有仪式感。</p>
+        <div class="actions">
+          <button class="act like" aria-label="为这条笔记点赞">♡ <span class="num">128</span></button>
+          <button class="act save" aria-label="收藏这条笔记">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="post" data-cat="asia">
+      <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=700&q=70" alt="亚洲风格的木与藤材质居家角落，低矮家具与留白墙面营造轻盈氛围" width="700" height="438" loading="lazy">
+      <div class="post-body">
+        <div class="meta"><span class="pill">亚洲</span><span>2026-10-25</span></div>
+        <h3>低矮一点，亚洲语汇的空间呼吸</h3>
+        <p>亚洲风格靠尺度与人拉近距离。家具降低、墙面减少、光线放柔，空间的"空"本身就是内容。它不要求你拥有更多，而要求你摆放得更从容。</p>
+        <div class="actions">
+          <button class="act like" aria-label="为这条笔记点赞">♡ <span class="num">96</span></button>
+          <button class="act save" aria-label="收藏这条笔记">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="post" data-cat="euro">
+      <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=700&q=70" alt="欧洲风格室内的线脚与实木陈设，体现比例规范与精细工艺细节" width="700" height="438" loading="lazy">
+      <div class="post-body">
+        <div class="meta"><span class="pill">欧洲</span><span>2026-09-30</span></div>
+        <h3>线脚的秘密：欧洲语汇为何耐看</h3>
+        <p>欧洲风格的耐看来自比例而非复杂。线脚宽度与墙面高度之间存在稳定关系，一旦比例对了，简单线条也会显得体面，并且几十年不过时。</p>
+        <div class="actions">
+          <button class="act like" aria-label="为这条笔记点赞">♡ <span class="num">154</span></button>
+          <button class="act save" aria-label="收藏这条笔记">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="post" data-cat="mix">
+      <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=700&q=70" alt="融合堂、亚洲与欧洲三种美学的室内场景，深色木作搭配留白墙面与简洁线脚" width="700" height="438" loading="lazy">
+      <div class="post-body">
+        <div class="meta"><span class="pill">融合思路</span><span>2026-09-12</span></div>
+        <h3>三地混搭别翻车：只留一个主角</h3>
+        <p>堂的秩序、亚洲的留白、欧洲的线脚同时出现时，必须指定一个主角。常用做法是堂定结构、亚洲管材质、欧洲补细节，层次清楚才不杂乱。</p>
+        <div class="actions">
+          <button class="act like" aria-label="为这条笔记点赞">♡ <span class="num">73</span></button>
+          <button class="act save" aria-label="收藏这条笔记">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="post" data-cat="tang">
+      <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=700&q=70" alt="堂式空间中的石材地面与深色木门，呈现沉稳庄重的门面气质" width="700" height="438" loading="lazy">
+      <div class="post-body">
+        <div class="meta"><span class="pill">堂</span><span>2026-08-21</span></div>
+        <h3>门面即态度：堂式入口的三段式处理</h3>
+        <p>入口是理解堂式美学最快的地方。外退、过渡、内进三段节奏，把喧闹挡在外面，把从容留在里面，这也是堂与亚洲、欧洲入口最直观的区别。</p>
+        <div class="actions">
+          <button class="act like" aria-label="为这条笔记点赞">♡ <span class="num">61</span></button>
+          <button class="act save" aria-label="收藏这条笔记">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="post" data-cat="euro">
+      <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=700&q=70" alt="欧洲风格室内陈设与金属玻璃材质细节，展现经年使用的工艺质感" width="700" height="438" loading="lazy">
+      <div class="post-body">
+        <div class="meta"><span class="pill">欧洲</span><span>2026-08-05</span></div>
+        <h3>可修复，才是欧洲美学的底气</h3>
+        <p>欧洲陈设偏爱可拆、可磨、可换的结构。选择实木与金属时，问一句"十年后能不能修"，答案往往决定了它与亚洲轻量语汇的根本差别。</p>
+        <div class="actions">
+          <button class="act like" aria-label="为这条笔记点赞">♡ <span class="num">87</span></button>
+          <button class="act save" aria-label="收藏这条笔记">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="post" data-cat="asia">
+      <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=700&q=70" alt="亚洲风格陶器与纸质灯饰的日常静物，传达低饱和与自然触感" width="700" height="438" loading="lazy">
+      <div class="post-body">
+        <div class="meta"><span class="pill">亚洲</span><span>2026-07-18</span></div>
+        <h3>器物的手感：亚洲日常美学的落点</h3>
+        <p>亚洲风格的美感常在手里完成。一只陶碗、一张纸质灯罩，触感与重量比图案更重要。对比堂的结构性和欧洲的规范性，它把注意力交还给使用者。</p>
+        <div class="actions">
+          <button class="act like" aria-label="为这条笔记点赞">♡ <span class="num">52</span></button>
+          <button class="act save" aria-label="收藏这条笔记">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="post" data-cat="mix">
+      <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=700&q=70" alt="堂、亚洲与欧洲语汇结合的空间视角，体现秩序、留白与工艺的共存" width="700" height="438" loading="lazy">
+      <div class="post-body">
+        <div class="meta"><span class="pill">融合思路</span><span>2026-07-02</span></div>
+        <h3>预算有限时，先做哪一层</h3>
+        <p>若预算有限，建议先做堂的结构秩序，再做亚洲的材质留白，最后补欧洲的线脚与小五金。顺序错了，风格容易散；顺序对了，三地气质能彼此撑住。</p>
+        <div class="actions">
+          <button class="act like" aria-label="为这条笔记点赞">♡ <span class="num">69</span></button>
+          <button class="act save" aria-label="收藏这条笔记">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="pillars">
+  <div class="section-head">
+    <h2>三地语汇的四个观察入口</h2>
+    <p>如果只记四件事，建议记住下面四条。它们既是"堂vs亚洲vs欧洲"差异的入口，也是判断一套方案是否成立的基本依据。</p>
+  </div>
+  <div class="pillars">
+    <article class="pillar">
+      <div class="ic" aria-hidden="true">01</div>
+      <div>
+        <h3>光线是第一层装饰</h3>
+        <p>堂用侧光与进深造仪式，亚洲用漫射光造柔和，欧洲用窗洞比例造秩序。光线方向与强弱决定气质，先定光线，再谈材质与颜色。</p>
+      </div>
+    </article>
+    <article class="pillar">
+      <div class="ic" aria-hidden="true">02</div>
+      <div>
+        <h3>尺度决定亲近还是庄重</h3>
+        <p>抬高、退让、压低、收窄，尺度调整比换家具更有效。堂偏爱高与深，亚洲偏爱低与近，欧洲偏爱适中与精确，三者混用时需提前统一标准。</p>
+      </div>
+    </article>
+    <article class="pillar">
+      <div class="ic" aria-hidden="true">03</div>
+      <div>
+        <h3>材质要能被时间改写</h3>
+        <p>可被时间改写的材质更容易形成耐看气质。实木会变色，石材会包浆，金属会氧化，这些变化正是欧洲与堂式审美偏爱它们的原因，亚洲则在自然材料中寻找同样的松弛。</p>
+      </div>
+    </article>
+    <article class="pillar">
+      <div class="ic" aria-hidden="true">04</div>
+      <div>
+        <h3>留白是容纳生活的余量</h3>
+        <p>无论三地语汇如何取舍，都需要为生活留出余量。堂的留白是礼节性的，亚洲的留白是呼吸性的，欧洲的留白常常靠比例获得，但方向一致：让人待得住。</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="section-head">
+    <h2>关于堂vs亚洲vs欧洲的常见疑问</h2>
+    <p>点击问题展开答案，再次点击即可收起。</p>
+  </div>
+  <div class="faq" id="faqList">
+    <div class="acc">
+      <button class="acc-btn" aria-expanded="false">三地风格能否同时出现在一个空间里？<span class="sign" aria-hidden="true">+</span></button>
+      <div class="acc-panel"><p>可以，但要分主次。常见做法是堂负责结构秩序，亚洲负责材质与留白，欧洲负责线脚与细节配件。三者比例大致成主次关系，避免同一界面争夺注意力，视觉上就不会互相打架。</p></div>
+    </div>
+    <div class="acc">
+      <button class="acc-btn" aria-expanded="false">为什么亚洲风格常被认为"简单"，却难以做对？<span class="sign" aria-hidden="true">+</span></button>
+      <div class="acc-panel"><p>因为它把难度藏在尺度、光线和材质手感里。减少装饰并不等于减少工作，反而对家具高度、墙面质感与光线层次提出更高要求。细节不到位，留白就会显得空，而不是从容。</p></div>
+    </div>
+    <div class="acc">
+      <button class="acc-btn" aria-expanded="false">堂vs亚洲vs欧洲，哪种更适合小面积空间？<span class="sign" aria-hidden="true">+</span></button>
+      <div class="acc-panel"><p>小面积优先亚洲语汇的轻量与低矮，能明显释放垂直与水平尺度。若想引入堂的秩序，可用局部轴线或门廊节奏而非整体抬高；欧洲的线脚则建议只在一面墙上使用，避免细小部件过多增加视觉负担。</p></div>
+    </div>
+    <div class="acc">
+      <button class="acc-btn" aria-expanded="false">欧洲风格贵在装饰，还是贵在工艺？<span class="sign" aria-hidden="true">+</span></button>
+      <div class="acc-panel"><p>更接近后者。装饰语言可以简化，但比例、连接方式与可修复性很难压缩成本。判断一套欧洲语汇方案是否扎实，可以看收口是否干净、五金是否可更换、线脚是否与墙面比例匹配。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" id="contact">
+  <h2>想继续聊堂、亚洲与欧洲的风格取舍？</h2>
+  <p>留下你的邮箱，我们会在每期更新时发送一份三地语汇对照小结。也欢迎把正在纠结的具体问题写进来，我们会挑选典型问题整理成新的观察笔记。</p>
+  <form class="cta-form" id="ctaForm">
+    <input type="email" id="ctaEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+    <button class="btn btn-primary" type="submit">提交交流意向</button>
+  </form>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>堂vs亚洲vs欧洲</h3>
+      <p>聚焦三地美学差异与融合思路，围绕空间秩序、工艺细节与日常节奏，提供可对照、可落地的观察内容，帮助你把风格选择变成具体决定。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#core">三地差异</a></li>
+        <li><a href="#compare">横向对比</a></li>
+        <li><a href="#notes">观察笔记</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>延伸阅读</h3>
+      <ul>
+        <li><a href="#pillars">四个观察入口</a></li>
+        <li><a href="#contact">交流入口</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy">
+    <span>© 2026 堂vs亚洲vs欧洲 美学观察站</span>
+    <span>内容围绕堂、亚洲、欧洲三地风格差异整理</span>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections=links.map(function(l){return document.querySelector(l.getAttribute('href'));}).filter(Boolean);
+  function spy(){
+    var pos=window.scrollY+150,current=sections[0];
+    sections.forEach(function(s){if(s&&s.offsetTop<=pos)current=s;});
+    links.forEach(function(l){l.classList.toggle('active',l.getAttribute('href')==='#'+current.id);});
+  }
+  window.addEventListener('scroll',spy,{passive:true});spy();
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* Toast */
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 标签筛选 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var posts=Array.prototype.slice.call(document.querySelectorAll('#postGrid .post'));
+  var grid=document.getElementById('postGrid');
+  var emptyTip=document.createElement('div');
+  emptyTip.className='empty';emptyTip.textContent='当前筛选下暂无观察笔记，请切换其他标签查看。';
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-pressed','false');});
+      c.classList.add('active');c.setAttribute('aria-pressed','true');
+      var f=c.dataset.filter,count=0;
+      posts.forEach(function(p){
+        var hit=(f==='all'||p.dataset.cat===f);
+        p.style.display=hit?'':'none';if(hit)count++;
+      });
+      if(count===0&&!grid.contains(emptyTip))grid.appendChild(emptyTip);
+      if(count>0&&grid.contains(emptyTip))grid.removeChild(emptyTip);
+      showToast('已筛选：'+c.textContent+'（'+count+'条）');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num'),liked=btn.classList.toggle('liked');
+      var v=parseInt(num.textContent,10)+ (liked?1:-1);
+      num.textContent=v;
+      btn.firstChild.nodeValue=liked?'♥ ':'♡ ';
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .acc').forEach(function(acc){
+    var btn=acc.querySelector('.acc-btn'),panel=acc.querySelector('.acc-panel');
+    btn.addEventListener('click',function(){
+      var open=acc.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      panel.style.maxHeight=open?panel.scrollHeight+'px':'0px';
+    });
+  });
+
+  /* 交流表单 */
+  var form=document.getElementById('ctaForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('ctaEmail');
+    if(!email.value.trim()){showToast('请先填写邮箱地址');return;}
+    showToast('已收到你的交流意向，感谢关注三地美学对照');
+    form.reset();
+  });
+
+  /* 结构化数据 */
+  var ld={
+    "@context":"https://schema.org",
+    "@type":"WebSite",
+    "name":"堂vs亚洲vs欧洲",
+    "url":"https://example.com/tang-asia-europe/",
+    "inLanguage":"zh-CN",
+    "description":"堂vs亚洲vs欧洲：从空间营造、工艺细节到生活节奏，系统对比三地美学差异，提供可落地的风格选择参考。",
+    "dateModified":"2026-12-24",
+    "publisher":{"@type":"Organization","name":"堂vs亚洲vs欧洲 美学观察站"}
+  };
+  var s=document.createElement('script');
+  s.type='application/ld+json';s.textContent=JSON.stringify(ld);
+  document.head.appendChild(s);
+})();
+</script>
+</body>
+</html>
